@@ -572,3 +572,27 @@ a curve or a leaf given twice and a spring value below 0.5, which Hyprland refus
 | `input_capture.enforce_barriers` | `?bool` | If enabled, throw a wayland error when a invalid barrier is received. null: Hyprland's default, `true`. |
 | `quirks.prefer_hdr` | enum: `.disable`, `.enable`, `.gamescope_only` | Prefer HDR mode. null: Hyprland's default, `disable`. |
 | `quirks.skip_non_kms_dmabuf_formats` | `?bool` | Do not report dmabuf formats which cannot be imported into KMS. null: Hyprland's default, `false`. |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
