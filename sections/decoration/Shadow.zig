@@ -14,7 +14,7 @@ sharp: ?bool = null,
 color: ?values.Gradient = null,
 /// Inactive shadow color. null: `color` through the app's `inactive` when that is set, else Hyprland's default.
 color_inactive: ?values.Gradient = null,
-/// Shadow's rendering offset. null: Hyprland's default, `2`.
+/// Shadow's rendering offset. null: Hyprland's default, `0, 0`.
 offset: ?values.Vec2 = null,
 /// Shadow's scale. null: Hyprland's default, `1`.
 scale: ?f64 = null,

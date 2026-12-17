@@ -199,7 +199,7 @@ a curve or a leaf given twice and a spring value below 0.5, which Hyprland refus
 | `decoration.shadow.sharp` | `?bool` | Whether the shadow should be sharp or not. null: Hyprland's default, `false`. |
 | `decoration.shadow.color` | `?values.Gradient` | Shadow's color. Alpha dictates shadow's opacity. null: Hyprland's default, `#1a1a1aee`. |
 | `decoration.shadow.color_inactive` | `?values.Gradient` | Inactive shadow color. null: `color` through the app's `inactive` when that is set, else Hyprland's default. |
-| `decoration.shadow.offset` | `?values.Vec2` | Shadow's rendering offset. null: Hyprland's default, `2`. |
+| `decoration.shadow.offset` | `?values.Vec2` | Shadow's rendering offset. null: Hyprland's default, `0, 0`. |
 | `decoration.shadow.scale` | `?f64` | Shadow's scale. null: Hyprland's default, `1`. |
 | `decoration.glow.enabled` | `?bool` | Enable inner glow on windows. null: Hyprland's default, `false`. |
 | `decoration.glow.range` | `?i64` | Glow range (size) in layout px. 0..100. null: Hyprland's default, `10`. |
@@ -326,13 +326,13 @@ a curve or a leaf given twice and a spring value below 0.5, which Hyprland refus
 | `input.tablet.enabled` | `?bool` | Whether input is enabled for tablets. null: Hyprland's default, `true`. |
 | `input.tablet.transform` | `?values.Transform` | Transform the input from tablets. null: Hyprland's default, `normal`. |
 | `input.tablet.output` | `?[]const u8` | The monitor to bind tablets. null: Hyprland's default, empty. |
-| `input.tablet.region_position` | `?values.Vec2` | Position of the mapped region in monitor layout. null: Hyprland's default, `2`. |
+| `input.tablet.region_position` | `?values.Vec2` | Position of the mapped region in monitor layout. null: Hyprland's default, `0, 0`. |
 | `input.tablet.absolute_region_position` | `?bool` | Whether to treat the region_position as an absolute position in monitor layout. null: Hyprland's default, `false`. |
-| `input.tablet.region_size` | `?values.Vec2` | Size of the mapped region. null: Hyprland's default, `2`. |
+| `input.tablet.region_size` | `?values.Vec2` | Size of the mapped region. null: Hyprland's default, `0, 0`. |
 | `input.tablet.relative_input` | `?bool` | Whether the input should be relative. null: Hyprland's default, `false`. |
 | `input.tablet.left_handed` | `?bool` | If enabled, the tablet will be rotated 180 degrees. null: Hyprland's default, `false`. |
-| `input.tablet.active_area_size` | `?values.Vec2` | Size of tablet's active area in mm. null: Hyprland's default, `2`. |
-| `input.tablet.active_area_position` | `?values.Vec2` | Position of the active area in mm. null: Hyprland's default, `2`. |
+| `input.tablet.active_area_size` | `?values.Vec2` | Size of tablet's active area in mm. null: Hyprland's default, `0, 0`. |
+| `input.tablet.active_area_position` | `?values.Vec2` | Position of the active area in mm. null: Hyprland's default, `0, 0`. |
 | `input.tablettool.eraser_button_mode` | enum: `.default`, `.button` | The eraser button on the tool: the hardware's own behavior, or a button event (see `eraser_button_override`). null: Hyprland's default, `default`. |
 | `input.tablettool.eraser_button_override` | `?i64` | Set a button to be button event when eraser_button_mode is set to 1. Has to be an int, cannot be a string. Must be a valid button (e.g. BTN_STYLUS) excluding fake buttons (e.g. BTN_TOOL_*) and keys (KEY_*). Check wev if you have any doubts regarding the ID. 0 means default. null: Hyprland's default, `0`. |
 | `input.tablettool.pressure_range_min` | `?f64` | Set the minimum pressure range for the tool, a negative number will set the default minimum pressure value. This is usually 0.0. null: Hyprland's default, `-1.0`. |
@@ -531,7 +531,7 @@ a curve or a leaf given twice and a spring value below 0.5, which Hyprland refus
 | `debug.vfr` | `?bool` | Controls the VFR status of Hyprland. Do not turn off unless debugging. null: Hyprland's default, `true`. |
 | `debug.invalidate_buffers` | enum: `.disable`, `.enable` | Allow buffer invalidation. null: Hyprland's default, `enable`. |
 | `debug.invalidate_fp16` | enum: `.disable`, `.enable`, `.auto` | Allow fp16 buffer invalidation. null: Hyprland's default, `enable`. |
-| `layout.single_window_aspect_ratio` | `?values.Vec2` | If specified, whenever only a single window is open, it will be coerced into the specified aspect ratio. null: Hyprland's default, `2, 0, 0`. |
+| `layout.single_window_aspect_ratio` | `?values.Vec2` | If specified, whenever only a single window is open, it will be coerced into the specified aspect ratio. null: Hyprland's default, `0, 0`. |
 | `layout.single_window_aspect_ratio_tolerance` | `?f64` | Minimum distance for single_window_aspect_ratio to take effect. null: Hyprland's default, `0.1`. |
 | `dwindle.force_split` | enum: `.follow_mouse`, `.left`, `.right` | Force a split direction for new windows. null: Hyprland's default, `follow_mouse`. |
 | `dwindle.preserve_split` | `?bool` | If enabled, the split will not change regardless of what happens to the container. null: Hyprland's default, `false`. |
