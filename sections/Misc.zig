@@ -98,6 +98,10 @@ bell_sound: ?[]const u8 = null,
 new_float_force_onscreen: ?i64 = null,
 /// Whether existing floating windows must remain fully/partially on-screen. null: Hyprland's default, `0`.
 float_force_onscreen: ?i64 = null,
+/// How long to wait, in ms, for windows to update after a layout change before forcing the new layout; 0 turns transactions off. 0..250. null: Hyprland's default, `50`.
+transaction_timeout: ?i64 = null,
+/// Whether workspaces being screenshared persist on their own. null: Hyprland's default, `true`.
+workspace_persist_shared: ?bool = null,
 
 /// Hyprland's `misc.col` options.
 pub const Col = @import("misc/Col.zig");

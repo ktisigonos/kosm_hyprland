@@ -441,6 +441,8 @@ a curve or a leaf given twice and a spring value below 0.5, which Hyprland refus
 | `misc.bell_sound` | `?[]const u8` | Path to custom wav/ogg system bell. `none` or an empty string mute it. `default` uses the system's current one. null: Hyprland's default, `default`. |
 | `misc.new_float_force_onscreen` | `?i64` | Whether new floating windows must be placed fully/partially on-screen. null: Hyprland's default, `2`. |
 | `misc.float_force_onscreen` | `?i64` | Whether existing floating windows must remain fully/partially on-screen. null: Hyprland's default, `0`. |
+| `misc.transaction_timeout` | `?i64` | How long to wait, in ms, for windows to update after a layout change before forcing the new layout; 0 turns transactions off. 0..250. null: Hyprland's default, `50`. |
+| `misc.workspace_persist_shared` | `?bool` | Whether workspaces being screenshared persist on their own. null: Hyprland's default, `true`. |
 | `layers.allow_new_top_layers_over_existing_fullscreen` | `?bool` | If false, newly mapped layers are not allowed to render over existing covering fullscreen window. Note that fullscreen hides all pre-existing top layers regardless of this setting. null: Hyprland's default, `true`. |
 | `layers.layers_hog_keyboard_focus` | `?bool` | If true, will make keyboard-interactive layers keep their focus on mouse move. null: Hyprland's default, `true`. |
 | `binds.pass_mouse_when_bound` | `?bool` | If disabled, will not pass the mouse events to apps / dragging windows around if a keybind has been triggered. null: Hyprland's default, `false`. |
